@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Caixa</title>
+  <link rel="stylesheet" href="caixa.css">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOPO -->
+<div class="topo"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="titulos">
+    <h2>Casa de Rações</h2>
+    <span>Sistema de Gestão</span>
+  </div>
+
+  <nav>
+      <a href="../Pricipal/index.html">Inicio</a>
+      <a href="../Produtos/produto.html">Produtos</a>
+      <a href="../clientes/clientes.html">Clientes</a>
+      <a href="caixa.html" class="ativo">Caixa</a>
+  </nav>
+</aside>
+
+<!-- CONTEÚDO -->
+<main class="content">
+
+  <!-- Cabeçalho -->
+  <div class="page-header">
+    <div>
+      <h1>Caixa</h1>
+      <p>Controle de caixa e vendas</p>
+    </div>
+
+    <button class="btn-primary">
+      <i class="fa-solid fa-plus"></i> Nova Venda
+    </button>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+    <div class="card">
+      <div>
+        <span>Total Hoje</span>
+        <h2 class="verde">R$ 203.80</h2>
+      </div>
+      <i class="fa-solid fa-arrow-trend-up icon green"></i>
+    </div>
+
+    <div class="card">
+      <div>
+        <span>Vendas Hoje</span>
+        <h2>3</h2>
+      </div>
+      <i class="fa-solid fa-cart-shopping icon blue"></i>
+    </div>
+
+    <div class="card">
+      <div>
+        <span>Ticket Médio</span>
+        <h2>R$ 67.93</h2>
+      </div>
+      <i class="fa-solid fa-calendar icon purple"></i>
+    </div>
+  </div>
+
+  <!-- Filtros -->
+  <div class="filtros">
+    <button class="ativo">Todas as Vendas</button>
+    <button>Hoje</button>
+    <button>Pendentes</button>
+  </div>
+
+  <!-- Histórico -->
+  <div class="historico">
+    <h3>Histórico de Vendas</h3>
+
+    <div class="venda">
+      <div>
+        <strong>João Silva</strong>
+        <span>14/01/2026 às 14:30</span>
+        <p>1x Ração para Cães Adultos 15kg - R$ 89.90</p>
+      </div>
+      <div class="valor">
+        <span class="preco verde">R$ 89.90</span>
+        <span class="badge">PIX</span>
+      </div>
+    </div>
+
+    <div class="venda">
+      <div>
+        <strong>Maria Santos</strong>
+        <span>14/01/2026 às 15:10</span>
+        <p>1x Areia Higiênica para Gatos 4kg</p>
+      </div>
+      <div class="valor">
+        <span class="preco verde">R$ 113.90</span>
+        <span class="badge">DINHEIRO</span>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+</body>
+</html>

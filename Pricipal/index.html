@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOPO -->
+<div class="topo"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="titulos">
+    <h2>Casa de Rações</h2>
+    <span>Sistema de Gestão</span>
+  </div>
+
+  <nav>
+    <a class="ativo" href="index.html">Inicio</a>
+    <a href="../Produtos/produto.html">Produtos</a>
+    <a href="../clientes/clientes.html">Clientes</a>
+    <a href="../caixa/caixa.html">Caixa</a>
+  </nav>
+</aside>
+
+<!-- CONTEÚDO -->
+<main class="content">
+
+  <!-- Cabeçalho -->
+  <div class="page-header">
+    <div>
+      <h1>Inicio</h1>
+      <p>Visão geral do seu negócio</p>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+    <div class="card">
+      <div>
+        <span>Vendas Hoje</span>
+        <h2>R$ 1.250,00</h2>
+      </div>
+      <i class="fa-solid fa-arrow-trend-up icon green"></i>
+    </div>
+
+    <div class="card">
+      <div>
+        <span>Produtos Cadastrados</span>
+        <h2>127</h2>
+      </div>
+      <i class="fa-solid fa-box icon blue"></i>
+    </div>
+
+    <div class="card">
+      <div>
+        <span>Clientes Ativos</span>
+        <h2>43</h2>
+      </div>
+      <i class="fa-solid fa-users icon purple"></i>
+    </div>
+
+    <div class="card">
+      <div>
+        <span>Clientes em Dívida</span>
+        <h2>8</h2>
+      </div>
+      <i class="fa-solid fa-circle-exclamation icon red"></i>
+    </div>
+  </div>
+
+  <!-- Blocos inferiores -->
+  <div class="grid-2">
+
+    <!-- Vendas Recentes -->
+    <div class="box">
+      <h3>Vendas Recentes</h3>
+
+      <div class="linha">
+        <div>
+          <strong>João Silva</strong>
+          <span>14/01/2026 às 14:30</span>
+        </div>
+        <span class="valor verde">R$ 85,00</span>
+      </div>
+
+      <div class="linha">
+        <div>
+          <strong>Maria Santos</strong>
+          <span>14/01/2026 às 13:15</span>
+        </div>
+        <span class="valor verde">R$ 150,00</span>
+      </div>
+
+      <div class="linha">
+        <div>
+          <strong>Pedro Oliveira</strong>
+          <span>14/01/2026 às 11:45</span>
+        </div>
+        <span class="valor verde">R$ 220,00</span>
+      </div>
+    </div>
+
+    <!-- Clientes em Dívida -->
+    <div class="box">
+      <h3>Clientes em Dívida</h3>
+
+      <div class="linha">
+        <div>
+          <strong>Carlos Mendes</strong>
+          <span>5 dias de atraso</span>
+        </div>
+        <span class="valor vermelho">R$ 320,00</span>
+      </div>
+
+      <div class="linha">
+        <div>
+          <strong>Lucia Ferreira</strong>
+          <span>12 dias de atraso</span>
+        </div>
+        <span class="valor vermelho">R$ 180,00</span>
+      </div>
+
+      <div class="linha">
+        <div>
+          <strong>Roberto Lima</strong>
+          <span>3 dias de atraso</span>
+        </div>
+        <span class="valor vermelho">R$ 450,00</span>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+</body>
+</html>

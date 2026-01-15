@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clientes</title>
+  <link rel="stylesheet" href="clientes.css">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+   <body>
+
+  <!-- TOPO -->
+  <div class="topo"></div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="titulos">
+      <h2>Casa de Ração</h2>
+      <span>Sistema de Gestão</span>
+    </div>
+
+    <nav>
+      <a href="../Pricipal/index.html">Início</a>
+      <a href="../Produtos/produto.html">Produtos</a>
+      <a class="ativo" href="clientes.html">Clientes</a>
+      <a href="../caixa/caixa.html">Caixa</a>
+    </nav>
+  </aside>
+
+  <!-- CONTEÚDO -->
+  <main class="content">
+    <div class="container">
+
+      <div class="header">
+        <div>
+          <h1>Clientes</h1>
+          <p>Gestão de clientes e dívidas</p>
+           </div>
+          <button class="btn-primary">
+          <i class="fa-solid fa-plus"></i> Novo Cliente
+        </button>
+       
+        
+      </div>
+
+      <div class="search">
+        <input type="text" placeholder="Buscar clientes...">
+      </div>
+
+      <div class="filtros">
+        <button class="ativo">Todos (5)</button>
+        <button>Com Dívida (3)</button>
+        <button>Em Dia (2)</button>
+      </div>
+
+      <table class="tabela">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>E-mail</th>
+            <th>Total Compras</th>
+            <th>Status</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>
+              <strong>João Silva</strong><br>
+              <span class="fone">(11) 98765-4321</span>
+            </td>
+            <td>joao@email.com</td>
+            <td>R$ 850.50</td>
+            <td><span class="status ok">Em dia</span></td>
+            <td class="acoes">
+              <i class="fa-solid fa-pen editar"></i>
+              <i class="fa-solid fa-trash excluir"></i>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <strong>Maria Santos</strong><br>
+              <span class="fone">(11) 97654-3210</span>
+            </td>
+            <td>-</td>
+            <td>R$ 1200.00</td>
+            <td>
+              <span class="status divida">R$ 180.00</span>
+              <button class="btn-receber">$ Receber</button>
+            </td>
+            <td class="acoes">
+              <i class="fa-solid fa-pen editar"></i>
+              <i class="fa-solid fa-trash excluir"></i>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </main>
+
+</body>
+</html>

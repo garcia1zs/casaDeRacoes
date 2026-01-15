@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+}
+
+/* TOPO */
+.topo {
+  height: 50px;
+  width: 100%;
+  background: #2c2c2c;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 50px;
+  left: 0;
+  width: 220px;
+  height: calc(100vh - 50px);
+  background: #171717;
+  color: white;
+  padding: 20px;
+}
+
+.titulos {
+  border-bottom: 1px solid #333;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.sidebar a:hover,
+.sidebar a.ativo {
+ background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    transition: background-color 0.3s ease;}
+
+
+/* CONTEÚDO */
+.content {
+  margin-left: 240px;
+  padding: 90px 40px 40px;
+}
+
+/* HEADER */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.page-header h1 {
+  margin: 0;
+}
+
+.page-header p {
+  margin-top: 4px;
+  color: #777;
+}
+
+/* BOTÃO */
+.btn-primario {
+  background: #0f172a;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primario i {
+  margin-right: 6px;
+}
+
+/* BUSCA */
+.busca {
+  margin: 25px 0;
+  background: #f1f1f1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.busca input {
+  border: none;
+  background: none;
+  width: 100%;
+  outline: none;
+}
+
+/* BOX */
+.box {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+/* TABELA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  text-align: left;
+  padding-bottom: 14px;
+  color: #555;
+}
+
+tbody td {
+  padding: 16px 0;
+  border-top: 1px solid #eee;
+}
+
+/* AÇÕES */
+.acoes {
+  display: flex;
+  gap: 14px;
+}
+
+.editar {
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.excluir {
+  color: #dc2626;
+  cursor: pointer;
+}

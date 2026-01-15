@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos</title>
+  <link rel="stylesheet" href="produtos.css">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOPO -->
+<div class="topo"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="titulos">
+    <h2>Casa de Rações</h2>
+    <span>Sistema de Gestão</span>
+  </div>
+
+  <nav>
+    <a href="../Pricipal/index.html">Inicio</a>
+    <a  class="ativo" href="produto.html">Produtos</a>
+    <a href="../clientes/clientes.html">Clientes</a>
+    <a href="../caixa/caixa.html">Caixa</a>
+  </nav>
+</aside>
+
+<!-- CONTEÚDO -->
+<main class="content">
+
+  <!-- Header -->
+  <div class="page-header">
+    <div>
+      <h1>Produtos</h1>
+      <p>Gestão de produtos e preços</p>
+    </div>
+    <button class="btn-primario">
+      <i class="fa-solid fa-plus"></i> Novo Produto
+    </button>
+  </div>
+
+  <!-- Busca -->
+  <div class="busca">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" placeholder="Buscar produtos...">
+  </div>
+
+  <!-- Tabela -->
+  <div class="box">
+    <table>
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Categoria</th>
+          <th>Preço</th>
+          <th>Estoque</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Ração para Cães Adultos 15kg</td>
+          <td>Cães</td>
+          <td>R$ 89.90</td>
+          <td>25 un</td>
+          <td class="acoes">
+            <i class="fa-solid fa-pen editar"></i>
+            <i class="fa-solid fa-trash excluir"></i>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ração para Gatos Filhotes 3kg</td>
+          <td>Gatos</td>
+          <td>R$ 45.50</td>
+          <td>18 un</td>
+          <td class="acoes">
+            <i class="fa-solid fa-pen editar"></i>
+            <i class="fa-solid fa-trash excluir"></i>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ração para Aves 5kg</td>
+          <td>Aves</td>
+          <td>R$ 28.00</td>
+          <td>40 un</td>
+          <td class="acoes">
+            <i class="fa-solid fa-pen editar"></i>
+            <i class="fa-solid fa-trash excluir"></i>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ração Premium Cães 20kg</td>
+          <td>Cães</td>
+          <td>R$ 145.00</td>
+          <td>12 un</td>
+          <td class="acoes">
+            <i class="fa-solid fa-pen editar"></i>
+            <i class="fa-solid fa-trash excluir"></i>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Areia Higiênica para Gatos 4kg</td>
+          <td>Gatos</td>
+          <td>R$ 22.90</td>
+          <td>30 un</td>
+          <td class="acoes">
+            <i class="fa-solid fa-pen editar"></i>
+            <i class="fa-solid fa-trash excluir"></i>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+
+</body>
+</html>
